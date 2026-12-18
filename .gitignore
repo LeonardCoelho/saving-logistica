@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.json
+coord_cache.json
+.venv/
+
+# Dados reais da operação: NUNCA versionar (ficam só na máquina local)
+data/*.xlsx
+data/*.xls
+data/*.csv
+~$*.xlsx
+
+# Dados fictícios de exemplo podem ser versionados
+!data/exemplo/
+!data/exemplo/*.xlsx
